@@ -1,0 +1,7 @@
+[project]
+name = "line-picker"
+version = "0.0.1"
+description = "Pick input lines"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
